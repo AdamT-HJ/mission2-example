@@ -1,0 +1,174 @@
+/* reset styling */
+* {
+   box-sizing: border-box; 
+   margin: 0;
+   padding: 0;
+}
+
+.navbar{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(240, 255, 241);
+    font-family: "Gochi Hand", cursive;
+
+}
+
+.navbar-links-box {
+    display: flex;
+    flex-direction: row;
+}
+
+.hero-image {
+    /* width of container is 100% */
+    width: 100%;
+    /* max-width for ultra wide screens - handle rest with RWD media queries */
+    max-width: 1200px;
+    /* so image will always be visible */
+    min-height: 400px;
+    background-image: url('images/ghibli-hero.avif');
+    /* scales image */
+    background-size: cover; 
+    background-position: center;
+    margin: 0 auto;
+    
+    /* to align and organize the text over the image */
+    display: flex;
+    align-items: end;
+    justify-content: flex-start;
+
+   
+}
+
+.hero-text {
+    font-family: "Gochi Hand", cursive;
+}
+
+
+
+.location-title{
+    background-color: rgb(240, 255, 241);
+    margin: 40px;
+    margin-bottom: 0px;
+    
+}
+
+.location-title-text {
+    font-family: "Gochi Hand", cursive;
+    font-size: 3rem;
+}
+
+
+
+
+/* 1. The main carousel section holds the buttons and the image box in a nice row */
+.location-carousel {
+    display: flex;
+    flex-direction: row;
+    align-items: center;      /* Centers the back/forward buttons vertically next to the image */
+    justify-content: center;   /* Centers the entire carousel horizontally on the screen */
+    width: 100%;
+    gap: 20px;                 /* Adds a nice clean space between buttons and your image box */
+    padding: 40px 0;           /* Gives the carousel some breathing room top and bottom */
+}
+
+/* 2. Control the size of the image BOX wrapper */
+.location-image-container {
+    width: 70vw;               /* Forces the image box to EXACTLY 70% of the viewport width */
+    max-width: 800px;         /* Optional safety limit so it doesn't get ridiculously giant on huge monitors */
+    height: 300px;             /* CRITICAL: Set a locked height so the page doesn't jump up and down when images swap! */
+    overflow: hidden;          /* Caps anything outside the box boundaries */
+    border-radius: 12px;       /* Gives it a soft, magical Ghibli-style rounded frame */
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15); /* Adds a premium subtle shadow underneath */
+}
+
+/* 3. Style the image tag inside that locked box */
+.location-image {
+    width: 100%;               /* Fills 100% of the 70vw wrapper box width */
+    height: 100%;              /* Fills 100% of the 450px wrapper box height */
+    
+    /* THE MAGIC KEYWORD: Works exactly like 'background-size: cover' but for <img> tags. 
+       It automatically crops the image to fill the locked dimensions without distorting! */
+    object-fit: contain;         
+    
+    background-position: center; /* Ensures the crop happens from the absolute middle of the image */
+}
+
+
+
+
+
+.class-container {
+    display: flex;
+    flex-direction: row;
+    margin: 40px;
+    margin-bottom: 0px;
+    justify-content: center;
+    gap: 30px;
+    width: 80vw;
+}
+
+.class-image {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 90%;
+    height: 200px;
+    font-family: "Gochi Hand", cursive;
+   
+    
+}
+
+.default-image {
+    background-image: url(./images/default-image.jpg);
+    background-size: cover;
+}
+
+.fighter-image {
+    background-image: url(./images/fighter.avif);
+    background-size: cover;
+     
+    
+}
+.mage-image {
+    background-image: url(./images/mage.avif);
+    background-size: cover;
+
+}
+.magical-creature-image { 
+    background-image: url(./images/magical_creature.avif);
+    background-size: cover;
+}
+
+
+.choose-class-text{
+    font-family: "Gochi Hand", cursive;
+}
+
+.class-list-item {
+  list-style: none;
+    padding: 12px;
+  background: rgb(240, 255, 241);
+  margin-bottom: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: "Gochi Hand", cursive;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.class-description-container {
+    display: flex;
+    flex-direction: row;
+    margin: 40px;
+    margin-top: 0px;
+    justify-content: center;
+    gap: 30px;
+    width: 80vw;
+}
+
+.class-description {
+    width: 100%;
+    font-family: "Gochi Hand", cursive;
+    background: rgb(203, 250, 207);
+    
+}
