@@ -155,6 +155,10 @@ function changeClass (selection) {
         classImage.classList.add("magical-creature-image");
         classDescription.textContent = "Who wouldn't want to be a magical creature?";
     }
+    else if (selection === "magical-creature") {
+        classImage.classList.add("magical-creature-image");
+        classDescription.textContent = "Who wouldn't want to be a magical creature?";
+    }
 
 
 
